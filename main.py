@@ -9,7 +9,7 @@ from sqlalchemy.exc import IntegrityError
 import database as db_mod
 import schemas
 
-app = FastAPI(title="ML Model Registry REST API", version="1.0.0")
+app = FastAPI(title="ML Model Registry REST API", version="1.1.0")
 
 def get_db():
     db = db_mod.SessionLocal()
