@@ -1,0 +1,9 @@
+services:
+  api:
+    image: ${IMAGE_NAME}:${IMAGE_TAG}
+    container_name: ml-registry-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
